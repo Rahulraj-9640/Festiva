@@ -458,4 +458,8 @@ Replace `MONGO_URI` with your Atlas connection string.
 
 ---
 
-*Built with ❤️ for event lovers | FESTIVA © 2024*
+*Built with ❤️ for event lovers | FESTIVA © 2026*
+
+
+
+
